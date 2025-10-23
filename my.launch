@@ -1,0 +1,13 @@
+<launch>
+    <!-- Run the sender node -->
+    <node pkg="my_pkg"
+          type="sender.py"
+          name="sender_node"
+          output="screen" />
+
+    <!-- Run the receiver node -->
+    <node pkg="my_pkg"
+          type="receiver.py"
+          name="receiver_node"
+          output="screen" />
+</launch>
